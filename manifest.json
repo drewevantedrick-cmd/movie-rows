@@ -1,0 +1,82 @@
+{
+ "id": "community.custom.movierows",
+ "version": "1.0.0",
+ "name": "My Movie Rows",
+ "description": "Hand-picked movie rows.",
+ "resources": [
+  "catalog"
+ ],
+ "types": [
+  "movie"
+ ],
+ "idPrefixes": [
+  "tt"
+ ],
+ "catalogs": [
+  {
+   "type": "movie",
+   "id": "best-bets",
+   "name": "Best Bets For You"
+  },
+  {
+   "type": "movie",
+   "id": "crime",
+   "name": "Crime, Heists & Payback"
+  },
+  {
+   "type": "movie",
+   "id": "characters",
+   "name": "Great Characters, Great Stories"
+  },
+  {
+   "type": "movie",
+   "id": "ops",
+   "name": "Skilled Pros & Special Ops"
+  },
+  {
+   "type": "movie",
+   "id": "action-comedy",
+   "name": "Action Comedies & Buddy Movies"
+  },
+  {
+   "type": "movie",
+   "id": "thrillers",
+   "name": "Thrillers That Don't Lose You"
+  },
+  {
+   "type": "movie",
+   "id": "showcase",
+   "name": "Home Theater Showcase"
+  },
+  {
+   "type": "movie",
+   "id": "true-stories",
+   "name": "True Stories"
+  },
+  {
+   "type": "movie",
+   "id": "rewind-live",
+   "name": "Kid Again: 2000s Family Movies"
+  },
+  {
+   "type": "movie",
+   "id": "rewind-animated",
+   "name": "Kid Again: Animated"
+  },
+  {
+   "type": "movie",
+   "id": "adventure",
+   "name": "Adventure & Treasure Hunts"
+  },
+  {
+   "type": "movie",
+   "id": "gems",
+   "name": "Hidden Gems"
+  },
+  {
+   "type": "movie",
+   "id": "racing",
+   "name": "Racing & Sports"
+  }
+ ]
+}
